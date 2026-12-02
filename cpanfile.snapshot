@@ -145,11 +145,10 @@ DISTRIBUTIONS
       Capture::Tiny 0
       ExtUtils::MakeMaker 6.52
       File::Which 0
+      HTML::LinkExtor 0
       HTTP::Tiny 0.044
       IO::Socket::SSL 1.56
       IO::Zlib 0
-      Mojo::DOM 0
-      Mojolicious 7.00
       Mozilla::CA 0
       Net::SSLeay 1.49
       Path::Tiny 0
@@ -1069,10 +1068,10 @@ DISTRIBUTIONS
       perl 5.006
       strict 0
       warnings 0
-  Email-Address-XS-1.05
-    pathname: P/PA/PALI/Email-Address-XS-1.05.tar.gz
+  Email-Address-XS-1.06
+    pathname: P/PA/PALI/Email-Address-XS-1.06.tar.gz
     provides:
-      Email::Address::XS 1.05
+      Email::Address::XS 1.06
     requirements:
       Carp 0
       Exporter 0
@@ -1411,16 +1410,16 @@ DISTRIBUTIONS
       parent 0
       perl 5.008001
       strictures 2.000000
-  HTML-Parser-3.86
-    pathname: O/OA/OALDERS/HTML-Parser-3.86.tar.gz
+  HTML-Parser-3.87
+    pathname: O/OA/OALDERS/HTML-Parser-3.87.tar.gz
     provides:
-      HTML::Entities 3.86
-      HTML::Filter 3.86
-      HTML::HeadParser 3.86
-      HTML::LinkExtor 3.86
-      HTML::Parser 3.86
-      HTML::PullParser 3.86
-      HTML::TokeParser 3.86
+      HTML::Entities 3.87
+      HTML::Filter 3.87
+      HTML::HeadParser 3.87
+      HTML::LinkExtor 3.87
+      HTML::Parser 3.87
+      HTML::PullParser 3.87
+      HTML::TokeParser 3.87
     requirements:
       Carp 0
       Exporter 0
@@ -1604,10 +1603,10 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 0
       Scalar::Util 1.08
       Test::More 0.88
-  JSON-XS-4.04
-    pathname: M/ML/MLEHMANN/JSON-XS-4.04.tar.gz
+  JSON-XS-4.06
+    pathname: M/ML/MLEHMANN/JSON-XS-4.06.tar.gz
     provides:
-      JSON::XS 4.04
+      JSON::XS 4.06
     requirements:
       Canary::Stability 0
       ExtUtils::MakeMaker 6.52
@@ -1765,39 +1764,39 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 6.42
       Test::More 0
       perl 5.005
-  MIME-tools-5.522
-    pathname: D/DS/DSKOLL/MIME-tools-5.522.tar.gz
+  MIME-tools-5.523
+    pathname: D/DS/DSKOLL/MIME-tools-5.523.tar.gz
     provides:
-      MIME::Body 5.522
-      MIME::Body::File 5.522
-      MIME::Body::InCore 5.522
-      MIME::Body::Scalar 5.522
-      MIME::Decoder 5.522
-      MIME::Decoder::Base64 5.522
-      MIME::Decoder::BinHex 5.522
-      MIME::Decoder::Binary 5.522
-      MIME::Decoder::Gzip64 5.522
-      MIME::Decoder::NBit 5.522
-      MIME::Decoder::QuotedPrint 5.522
-      MIME::Decoder::UU 5.522
-      MIME::Entity 5.522
-      MIME::Field::ConTraEnc 5.522
-      MIME::Field::ContDisp 5.522
-      MIME::Field::ContType 5.522
-      MIME::Field::ParamVal 5.522
-      MIME::Head 5.522
-      MIME::Parser 5.522
+      MIME::Body 5.523
+      MIME::Body::File 5.523
+      MIME::Body::InCore 5.523
+      MIME::Body::Scalar 5.523
+      MIME::Decoder 5.523
+      MIME::Decoder::Base64 5.523
+      MIME::Decoder::BinHex 5.523
+      MIME::Decoder::Binary 5.523
+      MIME::Decoder::Gzip64 5.523
+      MIME::Decoder::NBit 5.523
+      MIME::Decoder::QuotedPrint 5.523
+      MIME::Decoder::UU 5.523
+      MIME::Entity 5.523
+      MIME::Field::ConTraEnc 5.523
+      MIME::Field::ContDisp 5.523
+      MIME::Field::ContType 5.523
+      MIME::Field::ParamVal 5.523
+      MIME::Head 5.523
+      MIME::Parser 5.523
       MIME::Parser::FileInto undef
       MIME::Parser::FileUnder undef
       MIME::Parser::Filer undef
       MIME::Parser::Reader undef
       MIME::Parser::Results undef
-      MIME::Tools 5.522
+      MIME::Tools 5.523
       MIME::WordDecoder undef
       MIME::WordDecoder::ISO_8859 undef
       MIME::WordDecoder::US_ASCII undef
       MIME::WordDecoder::UTF_8 undef
-      MIME::Words 5.522
+      MIME::Words 5.523
     requirements:
       ExtUtils::MakeMaker 6.59
       File::Path 1
@@ -2793,18 +2792,18 @@ DISTRIBUTIONS
     requirements:
       Carp 0
       ExtUtils::MakeMaker 0
-  Travel-Status-DE-DBRIS-0.39
-    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.39.tar.gz
+  Travel-Status-DE-DBRIS-0.40
+    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.40.tar.gz
     provides:
-      Travel::Status::DE::DBRIS 0.39
-      Travel::Status::DE::DBRIS::Formation 0.39
-      Travel::Status::DE::DBRIS::Formation::Carriage 0.39
-      Travel::Status::DE::DBRIS::Formation::Group 0.39
-      Travel::Status::DE::DBRIS::Formation::Sector 0.39
-      Travel::Status::DE::DBRIS::Journey 0.39
-      Travel::Status::DE::DBRIS::JourneyAtStop 0.39
-      Travel::Status::DE::DBRIS::Location 0.39
-      Travel::Status::DE::DBRIS::Operators 0.39
+      Travel::Status::DE::DBRIS 0.40
+      Travel::Status::DE::DBRIS::Formation 0.40
+      Travel::Status::DE::DBRIS::Formation::Carriage 0.40
+      Travel::Status::DE::DBRIS::Formation::Group 0.40
+      Travel::Status::DE::DBRIS::Formation::Sector 0.40
+      Travel::Status::DE::DBRIS::Journey 0.40
+      Travel::Status::DE::DBRIS::JourneyAtStop 0.40
+      Travel::Status::DE::DBRIS::Location 0.40
+      Travel::Status::DE::DBRIS::Operators 0.40
     requirements:
       Carp 0
       Class::Accessor 0.16
@@ -2824,18 +2823,18 @@ DISTRIBUTIONS
       Test::Pod 0
       UUID 0
       perl v5.20.0
-  Travel-Status-DE-HAFAS-6.25
-    pathname: D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
+  Travel-Status-DE-HAFAS-6.26
+    pathname: D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
     provides:
-      Travel::Status::DE::HAFAS 6.25
-      Travel::Status::DE::HAFAS::Journey 6.25
-      Travel::Status::DE::HAFAS::Location 6.25
-      Travel::Status::DE::HAFAS::Message 6.25
-      Travel::Status::DE::HAFAS::Polyline 6.25
-      Travel::Status::DE::HAFAS::Product 6.25
-      Travel::Status::DE::HAFAS::Services 6.25
-      Travel::Status::DE::HAFAS::Stop 6.25
-      Travel::Status::DE::HAFAS::StopFinder 6.25
+      Travel::Status::DE::HAFAS 6.26
+      Travel::Status::DE::HAFAS::Journey 6.26
+      Travel::Status::DE::HAFAS::Location 6.26
+      Travel::Status::DE::HAFAS::Message 6.26
+      Travel::Status::DE::HAFAS::Polyline 6.26
+      Travel::Status::DE::HAFAS::Product 6.26
+      Travel::Status::DE::HAFAS::Services 6.26
+      Travel::Status::DE::HAFAS::Stop 6.26
+      Travel::Status::DE::HAFAS::StopFinder 6.26
     requirements:
       Carp 0
       Class::Accessor 0.16
