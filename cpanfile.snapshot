@@ -145,10 +145,11 @@ DISTRIBUTIONS
       Capture::Tiny 0
       ExtUtils::MakeMaker 6.52
       File::Which 0
-      HTML::LinkExtor 0
       HTTP::Tiny 0.044
       IO::Socket::SSL 1.56
       IO::Zlib 0
+      Mojo::DOM 0
+      Mojolicious 7.00
       Mozilla::CA 0
       Net::SSLeay 1.49
       Path::Tiny 0
@@ -359,10 +360,10 @@ DISTRIBUTIONS
       perl 5.008001
       strict 0
       warnings 0
-  Clone-0.51
-    pathname: A/AT/ATOOMIC/Clone-0.51.tar.gz
+  Clone-0.53
+    pathname: A/AT/ATOOMIC/Clone-0.53.tar.gz
     provides:
-      Clone 0.51
+      Clone 0.53
     requirements:
       ExtUtils::MakeMaker 0
   Clone-Choose-0.010
@@ -1594,11 +1595,11 @@ DISTRIBUTIONS
       IO::String 1.08
     requirements:
       ExtUtils::MakeMaker 0
-  JSON-4.11
-    pathname: I/IS/ISHIGAKI/JSON-4.11.tar.gz
+  JSON-4.12
+    pathname: I/IS/ISHIGAKI/JSON-4.12.tar.gz
     provides:
-      JSON 4.11
-      JSON::Backend::PP 4.11
+      JSON 4.12
+      JSON::Backend::PP 4.12
     requirements:
       ExtUtils::MakeMaker 0
       Scalar::Util 1.08
@@ -1764,39 +1765,39 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 6.42
       Test::More 0
       perl 5.005
-  MIME-tools-5.523
-    pathname: D/DS/DSKOLL/MIME-tools-5.523.tar.gz
+  MIME-tools-5.524
+    pathname: D/DS/DSKOLL/MIME-tools-5.524.tar.gz
     provides:
-      MIME::Body 5.523
-      MIME::Body::File 5.523
-      MIME::Body::InCore 5.523
-      MIME::Body::Scalar 5.523
-      MIME::Decoder 5.523
-      MIME::Decoder::Base64 5.523
-      MIME::Decoder::BinHex 5.523
-      MIME::Decoder::Binary 5.523
-      MIME::Decoder::Gzip64 5.523
-      MIME::Decoder::NBit 5.523
-      MIME::Decoder::QuotedPrint 5.523
-      MIME::Decoder::UU 5.523
-      MIME::Entity 5.523
-      MIME::Field::ConTraEnc 5.523
-      MIME::Field::ContDisp 5.523
-      MIME::Field::ContType 5.523
-      MIME::Field::ParamVal 5.523
-      MIME::Head 5.523
-      MIME::Parser 5.523
+      MIME::Body 5.524
+      MIME::Body::File 5.524
+      MIME::Body::InCore 5.524
+      MIME::Body::Scalar 5.524
+      MIME::Decoder 5.524
+      MIME::Decoder::Base64 5.524
+      MIME::Decoder::BinHex 5.524
+      MIME::Decoder::Binary 5.524
+      MIME::Decoder::Gzip64 5.524
+      MIME::Decoder::NBit 5.524
+      MIME::Decoder::QuotedPrint 5.524
+      MIME::Decoder::UU 5.524
+      MIME::Entity 5.524
+      MIME::Field::ConTraEnc 5.524
+      MIME::Field::ContDisp 5.524
+      MIME::Field::ContType 5.524
+      MIME::Field::ParamVal 5.524
+      MIME::Head 5.524
+      MIME::Parser 5.524
       MIME::Parser::FileInto undef
       MIME::Parser::FileUnder undef
       MIME::Parser::Filer undef
       MIME::Parser::Reader undef
       MIME::Parser::Results undef
-      MIME::Tools 5.523
+      MIME::Tools 5.524
       MIME::WordDecoder undef
       MIME::WordDecoder::ISO_8859 undef
       MIME::WordDecoder::US_ASCII undef
       MIME::WordDecoder::UTF_8 undef
-      MIME::Words 5.523
+      MIME::Words 5.524
     requirements:
       ExtUtils::MakeMaker 6.59
       File::Path 1
@@ -1996,8 +1997,8 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 0
       Mojolicious 9.41
       perl 5.020
-  Mojolicious-9.54
-    pathname: S/SR/SRI/Mojolicious-9.54.tar.gz
+  Mojolicious-9.55
+    pathname: S/SR/SRI/Mojolicious-9.55.tar.gz
     provides:
       Mojo undef
       Mojo::Asset undef
@@ -2067,7 +2068,7 @@ DISTRIBUTIONS
       Mojo::UserAgent::Transactor undef
       Mojo::Util undef
       Mojo::WebSocket undef
-      Mojolicious 9.54
+      Mojolicious 9.55
       Mojolicious::Command undef
       Mojolicious::Command::Author::cpanify undef
       Mojolicious::Command::Author::generate undef
@@ -2169,10 +2170,10 @@ DISTRIBUTIONS
     requirements:
       ExtUtils::MakeMaker 0
       Module::Runtime 0.014
-  Mozilla-CA-20261105
-    pathname: L/LW/LWP/Mozilla-CA-20261105.tar.gz
+  Mozilla-CA-20261204
+    pathname: L/LW/LWP/Mozilla-CA-20261204.tar.gz
     provides:
-      Mozilla::CA 20261105
+      Mozilla::CA 20261204
     requirements:
       ExtUtils::MakeMaker 0
   Net-HTTP-6.24
@@ -2193,11 +2194,11 @@ DISTRIBUTIONS
       perl 5.006002
       strict 0
       warnings 0
-  Net-SSLeay-1.96
-    pathname: C/CH/CHRISN/Net-SSLeay-1.96.tar.gz
+  Net-SSLeay-1.98
+    pathname: C/CH/CHRISN/Net-SSLeay-1.98.tar.gz
     provides:
-      Net::SSLeay 1.96
-      Net::SSLeay::Handle 1.96
+      Net::SSLeay 1.98
+      Net::SSLeay::Handle 1.98
     requirements:
       English 0
       ExtUtils::MakeMaker 0
@@ -2744,66 +2745,66 @@ DISTRIBUTIONS
       Scalar::Util 0
       Sub::Quote 0
       overload 0
-  TimeDate-2.35
-    pathname: A/AT/ATOOMIC/TimeDate-2.35.tar.gz
+  TimeDate-2.38
+    pathname: A/AT/ATOOMIC/TimeDate-2.38.tar.gz
     provides:
-      Date::Format 2.35
-      Date::Format::Generic 2.35
-      Date::Language 2.35
-      Date::Language::Afar 2.35
-      Date::Language::Amharic 2.35
-      Date::Language::Arabic 2.35
-      Date::Language::Austrian 2.35
-      Date::Language::Brazilian 2.35
-      Date::Language::Bulgarian 2.35
-      Date::Language::Chinese 2.35
-      Date::Language::Chinese_GB 2.35
-      Date::Language::Czech 2.35
-      Date::Language::Danish 2.35
-      Date::Language::Dutch 2.35
-      Date::Language::English 2.35
-      Date::Language::Finnish 2.35
-      Date::Language::French 2.35
-      Date::Language::Gedeo 2.35
-      Date::Language::German 2.35
-      Date::Language::Greek 2.35
-      Date::Language::Hungarian 2.35
-      Date::Language::Icelandic 2.35
-      Date::Language::Italian 2.35
-      Date::Language::Norwegian 2.35
-      Date::Language::Occitan 2.35
-      Date::Language::Oromo 2.35
-      Date::Language::Portuguese 2.35
-      Date::Language::Romanian 2.35
-      Date::Language::Russian 2.35
-      Date::Language::Russian_cp1251 2.35
-      Date::Language::Russian_koi8r 2.35
-      Date::Language::Sidama 2.35
-      Date::Language::Somali 2.35
-      Date::Language::Spanish 2.35
-      Date::Language::Swedish 2.35
-      Date::Language::Tigrinya 2.35
-      Date::Language::TigrinyaEritrean 2.35
-      Date::Language::TigrinyaEthiopian 2.35
-      Date::Language::Turkish 2.35
-      Date::Parse 2.35
-      Time::Zone 2.35
-      TimeDate 2.35
+      Date::Format 2.38
+      Date::Format::Generic 2.38
+      Date::Language 2.38
+      Date::Language::Afar 2.38
+      Date::Language::Amharic 2.38
+      Date::Language::Arabic 2.38
+      Date::Language::Austrian 2.38
+      Date::Language::Brazilian 2.38
+      Date::Language::Bulgarian 2.38
+      Date::Language::Chinese 2.38
+      Date::Language::Chinese_GB 2.38
+      Date::Language::Czech 2.38
+      Date::Language::Danish 2.38
+      Date::Language::Dutch 2.38
+      Date::Language::English 2.38
+      Date::Language::Finnish 2.38
+      Date::Language::French 2.38
+      Date::Language::Gedeo 2.38
+      Date::Language::German 2.38
+      Date::Language::Greek 2.38
+      Date::Language::Hungarian 2.38
+      Date::Language::Icelandic 2.38
+      Date::Language::Italian 2.38
+      Date::Language::Norwegian 2.38
+      Date::Language::Occitan 2.38
+      Date::Language::Oromo 2.38
+      Date::Language::Portuguese 2.38
+      Date::Language::Romanian 2.38
+      Date::Language::Russian 2.38
+      Date::Language::Russian_cp1251 2.38
+      Date::Language::Russian_koi8r 2.38
+      Date::Language::Sidama 2.38
+      Date::Language::Somali 2.38
+      Date::Language::Spanish 2.38
+      Date::Language::Swedish 2.38
+      Date::Language::Tigrinya 2.38
+      Date::Language::TigrinyaEritrean 2.38
+      Date::Language::TigrinyaEthiopian 2.38
+      Date::Language::Turkish 2.38
+      Date::Parse 2.38
+      Time::Zone 2.38
+      TimeDate 2.38
     requirements:
       Carp 0
       ExtUtils::MakeMaker 0
-  Travel-Status-DE-DBRIS-0.40
-    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.40.tar.gz
+  Travel-Status-DE-DBRIS-0.41
+    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
     provides:
-      Travel::Status::DE::DBRIS 0.40
-      Travel::Status::DE::DBRIS::Formation 0.40
-      Travel::Status::DE::DBRIS::Formation::Carriage 0.40
-      Travel::Status::DE::DBRIS::Formation::Group 0.40
-      Travel::Status::DE::DBRIS::Formation::Sector 0.40
-      Travel::Status::DE::DBRIS::Journey 0.40
-      Travel::Status::DE::DBRIS::JourneyAtStop 0.40
-      Travel::Status::DE::DBRIS::Location 0.40
-      Travel::Status::DE::DBRIS::Operators 0.40
+      Travel::Status::DE::DBRIS 0.41
+      Travel::Status::DE::DBRIS::Formation 0.41
+      Travel::Status::DE::DBRIS::Formation::Carriage 0.41
+      Travel::Status::DE::DBRIS::Formation::Group 0.41
+      Travel::Status::DE::DBRIS::Formation::Sector 0.41
+      Travel::Status::DE::DBRIS::Journey 0.41
+      Travel::Status::DE::DBRIS::JourneyAtStop 0.41
+      Travel::Status::DE::DBRIS::Location 0.41
+      Travel::Status::DE::DBRIS::Operators 0.41
     requirements:
       Carp 0
       Class::Accessor 0.16
