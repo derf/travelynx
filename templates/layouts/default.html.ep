@@ -101,6 +101,8 @@
 	</nav>
 </div>
 
+<hr class="nav-padding">
+
 % if (app->mode eq 'development') {
 <div class="container">
 	<div class="row">
