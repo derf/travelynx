@@ -12,7 +12,7 @@ if ! [ -r travelynx.conf ]; then
 	exit 1
 fi
 
-. local/email-transport.sh
+. /local/email-transport.sh
 
 if [ "$1" = worker ]; then
 	exec perl index.pl worker
