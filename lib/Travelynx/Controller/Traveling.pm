@@ -983,8 +983,8 @@ sub station {
 				  $status->results;
 
 				$status = {
-					station_eva  => $station,
-					station_name => $status->{result}->name,
+					station_eva      => $station,
+					station_name     => $status->{result}->name,
 					related_stations => [],
 				};
 			}
@@ -1607,6 +1607,30 @@ sub year_in_review {
 		review => $review,
 	);
 
+}
+
+sub missing_data {
+	my ($self) = @_;
+
+	my @journeys = $self->journeys->get(
+		uid              => $self->current_user->{id},
+		sort             => 'asc',
+		missing_polyline => 1,
+		with_datetime    => 1
+	);
+
+	$self->respond_to(
+		json => {
+			json => {
+				journeys => [@journeys],
+			}
+		},
+		any => {
+			template => 'history_missing_data',
+			title    => "travelynx: missing data",
+			journeys => [@journeys]
+		}
+	);
 }
 
 sub yearly_history {

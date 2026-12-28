@@ -790,6 +790,10 @@ sub get {
 		$where{effective_visibility} = { '>=', $opt{min_visibility} };
 	}
 
+	if ( $opt{missing_polyline} ) {
+		$where{distance_polyline} = undef;
+	}
+
 	my @travels;
 
 	my $res = $db->select( 'journeys_str', \@select, \%where, \%order );
