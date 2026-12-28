@@ -1,0 +1,10 @@
+<div class="row">
+	<div class="col s12 m12 l12">
+		<p>Die folgende Auflistung enthält nur Fahrten mit fehlenden Routendaten („Polylines“).
+		Eine Auflistung von Fahrten mit anderweitig fehlerhaften oder unvollständigen (Routen-)Daten folgt später.</p>
+	</div>
+</div>
+
+% if (stash('journeys')) {
+	%= include '_history_trains', date_format => '%d.%m.%Y', journeys => stash('journeys'), order => 'asc';
+% }
