@@ -519,7 +519,7 @@ msgstr "Diese Instanz erlaubt derzeit keine Registrierung neuer Accounts"
 # register.html.ep
 
 msgid "register.name"
-msgstr "Name (alphanumerisch)"
+msgstr "Login (alphanumerisch)"
 
 msgid "register.mail"
 msgstr "E-Mail-Adresse"

@@ -519,7 +519,7 @@ msgstr "This instance does not allow registration of new accounts at the moment"
 # register.html.ep
 
 msgid "register.name"
-msgstr "Name (alphanumeric)"
+msgstr "Login (alphanumeric)"
 
 msgid "register.mail"
 msgstr "Email address"
