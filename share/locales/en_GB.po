@@ -310,6 +310,9 @@ msgstr "The DBRIS / bahn.de backend is fully usable again (for now)."
 
 # history.html.ep
 
+msgid "history.missing-data"
+msgstr "missing data"
+
 msgid "history.high-scores"
 msgstr "By Attribute"
 

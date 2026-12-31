@@ -310,6 +310,9 @@ msgstr "Das DBRIS / bahn.de-Backend ist (vorerst) wieder vollumfänglich nutzbar
 
 # history.html.ep
 
+msgid "history.missing-data"
+msgstr "Datenpflege"
+
 msgid "history.high-scores"
 msgstr "Nach Eigenschaft"
 
