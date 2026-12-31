@@ -310,6 +310,9 @@ msgstr "Das DBRIS / bahn.de-Backend ist (vorerst) wieder vollumfänglich nutzbar
 
 # history.html.ep
 
+msgid "history.missing-data"
+msgstr "Datenpflege"
+
 msgid "history.high-scores"
 msgstr "Nach Eigenschaft"
 
@@ -519,7 +522,7 @@ msgstr "Diese Instanz erlaubt derzeit keine Registrierung neuer Accounts"
 # register.html.ep
 
 msgid "register.name"
-msgstr "Name (alphanumerisch)"
+msgstr "Login (alphanumerisch)"
 
 msgid "register.mail"
 msgstr "E-Mail-Adresse"
